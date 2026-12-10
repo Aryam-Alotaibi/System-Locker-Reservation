@@ -72,7 +72,7 @@ public class Student {
     static boolean overlaps(String a, String b){
         return a.equals(BOTH) || b.equals(BOTH) || a.equals(b);
     }
-    
+    // Checks if a locker is free for the chosen term (no overlapping booking exists)
     static boolean isFree(int locker, String term){
         for(Booking b : bookings){
             if(b.locker == locker && overlaps(b.term, term)) return false;
